@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.3
+
+Fixed:
+- When the flow was presented from UIKit (`PullyAuth.makeViewController` +
+  `present`) on a device in dark mode, light designs showed nearly invisible
+  text-field placeholders. The flow now always uses the requested
+  `brightness`, regardless of the device appearance.
+
 ## 1.1.2
 
 Fixed:

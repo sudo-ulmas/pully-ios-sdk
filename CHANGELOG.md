@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.1.2
+
+Fixed:
+- The back button on the registration code (OTP) screen did nothing. It now
+  ends the flow with `AuthResult.cancelled(.user)`.
+- Going back from identity verification or password creation no longer
+  returns to an OTP screen whose code was already used.
+- The keyboard is dismissed before the login form is submitted.
+- `.mkb` in dark mode: the OTP resend countdown, disabled button text and
+  password visibility icon are now readable.
+
+Changed:
+- MyID identity verification errors show a specific localized message
+  (ru/uz/en) for known MyID error codes instead of a generic one.
+
 ## 1.1.1
 
 Changed:

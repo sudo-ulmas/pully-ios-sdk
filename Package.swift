@@ -27,8 +27,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Pully",
-            url: "https://github.com/sudo-ulmas/pully-ios-sdk/releases/download/1.1.1/Pully.xcframework.zip",
-            checksum: "eb74e35da151e1f82caa165a003ff617f3828ef8e3cf54e8865b6fd0cdf3b7ef"
+            url: "https://github.com/sudo-ulmas/pully-ios-sdk/releases/download/1.1.2/Pully.xcframework.zip",
+            checksum: "5d17aedd427aff05cb0e4823d08def751ddab631cc8000e05ba3b0460e66a1c9"
         ),
         // Binary targets cannot declare dependencies, so this thin wrapper
         // links MyIdSDK for the partner. Its single source file re-exports
